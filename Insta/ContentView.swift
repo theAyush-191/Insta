@@ -6,19 +6,18 @@
 //
 
 import SwiftUI
-
 struct ContentView: View {
+    @EnvironmentObject var viewModel: AuthViewModal
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        Group {
+            if viewModel.userSession != nil && viewModel.isVerified {
+                MainTabsView()
+                }else {
+                    LoginView()
+            }
         }
-        .padding()
     }
 }
-
 #Preview {
-    ContentView()
+    ContentView().environmentObject(AuthViewModal())
 }

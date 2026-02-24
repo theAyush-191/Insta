@@ -6,13 +6,36 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A9A1475E2F335B26002976CA /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = A9A1475D2F335B26002976CA /* Lottie */; };
+		A9A1476F2F33A1F7002976CA /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = A9A1476E2F33A1F7002976CA /* FirebaseAuth */; };
+		A9A147712F33A1F7002976CA /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = A9A147702F33A1F7002976CA /* FirebaseFirestore */; };
+		A9A147732F33A1F7002976CA /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = A9A147722F33A1F7002976CA /* FirebaseFunctions */; };
+		A9A147752F33A1F7002976CA /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = A9A147742F33A1F7002976CA /* FirebaseMessaging */; };
+		A9A147772F33A1F7002976CA /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = A9A147762F33A1F7002976CA /* FirebaseStorage */; };
+		A9EADEF72F3E1CCD009C9470 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = A9EADEF62F3E1CCD009C9470 /* Kingfisher */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A9A1470B2F2E70F3002976CA /* Insta.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Insta.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A9A147552F325CCB002976CA /* Exceptions for "Insta" folder in "Insta" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A9A1470A2F2E70F3002976CA /* Insta */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A9A1470D2F2E70F3002976CA /* Insta */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A9A147552F325CCB002976CA /* Exceptions for "Insta" folder in "Insta" target */,
+			);
 			path = Insta;
 			sourceTree = "<group>";
 		};
@@ -23,6 +46,13 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A9A1475E2F335B26002976CA /* Lottie in Frameworks */,
+				A9A1476F2F33A1F7002976CA /* FirebaseAuth in Frameworks */,
+				A9EADEF72F3E1CCD009C9470 /* Kingfisher in Frameworks */,
+				A9A147752F33A1F7002976CA /* FirebaseMessaging in Frameworks */,
+				A9A147712F33A1F7002976CA /* FirebaseFirestore in Frameworks */,
+				A9A147732F33A1F7002976CA /* FirebaseFunctions in Frameworks */,
+				A9A147772F33A1F7002976CA /* FirebaseStorage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +95,13 @@
 			);
 			name = Insta;
 			packageProductDependencies = (
+				A9A1475D2F335B26002976CA /* Lottie */,
+				A9A1476E2F33A1F7002976CA /* FirebaseAuth */,
+				A9A147702F33A1F7002976CA /* FirebaseFirestore */,
+				A9A147722F33A1F7002976CA /* FirebaseFunctions */,
+				A9A147742F33A1F7002976CA /* FirebaseMessaging */,
+				A9A147762F33A1F7002976CA /* FirebaseStorage */,
+				A9EADEF62F3E1CCD009C9470 /* Kingfisher */,
 			);
 			productName = Insta;
 			productReference = A9A1470B2F2E70F3002976CA /* Insta.app */;
@@ -94,6 +131,11 @@
 			);
 			mainGroup = A9A147022F2E70F3002976CA;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A9A1475C2F335B26002976CA /* XCRemoteSwiftPackageReference "lottie-ios" */,
+				A9A1476D2F33A1F7002976CA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				A9EADEF52F3E1CCD009C9470 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A9A1470C2F2E70F3002976CA /* Products */;
 			projectDirPath = "";
@@ -256,6 +298,7 @@
 				DEVELOPMENT_TEAM = SU4W2T7DVJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Insta/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +331,7 @@
 				DEVELOPMENT_TEAM = SU4W2T7DVJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Insta/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -332,6 +376,71 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A9A1475C2F335B26002976CA /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.6.0;
+			};
+		};
+		A9A1476D2F33A1F7002976CA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.9.0;
+			};
+		};
+		A9EADEF52F3E1CCD009C9470 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.6.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A9A1475D2F335B26002976CA /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A9A1475C2F335B26002976CA /* XCRemoteSwiftPackageReference "lottie-ios" */;
+			productName = Lottie;
+		};
+		A9A1476E2F33A1F7002976CA /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A9A1476D2F33A1F7002976CA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		A9A147702F33A1F7002976CA /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A9A1476D2F33A1F7002976CA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		A9A147722F33A1F7002976CA /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A9A1476D2F33A1F7002976CA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		A9A147742F33A1F7002976CA /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A9A1476D2F33A1F7002976CA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		A9A147762F33A1F7002976CA /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A9A1476D2F33A1F7002976CA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		A9EADEF62F3E1CCD009C9470 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A9EADEF52F3E1CCD009C9470 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A9A147032F2E70F3002976CA /* Project object */;
 }
